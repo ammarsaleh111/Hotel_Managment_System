@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="20.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hmss.Controller.AdminReservationsController">
+    <padding><Insets bottom="30.0" left="30.0" right="30.0" top="30.0" /></padding>
+    <Label text="Reservations Report"><font><Font name="Arial Bold" size="32.0" /></font></Label>
+
+    <!-- Filter and Stats Section -->
+    <HBox spacing="15.0" alignment="BOTTOM_LEFT" styleClass="card">
+        <padding><Insets top="15.0" right="20.0" bottom="15.0" left="20.0" /></padding>
+        <VBox>
+            <Label text="From Date" styleClass="form-label"/>
+            <HBox spacing="8.0">
+                <DatePicker fx:id="fromDate" styleClass="date-picker" />
+            </HBox>
+        </VBox>
+        <VBox>
+            <Label text="To Date" styleClass="form-label"/>
+            <HBox spacing="8.0">
+                <DatePicker fx:id="toDate" styleClass="date-picker" />
+            </HBox>
+        </VBox>
+        <Button onAction="#handleApplyFilter" text="Apply" styleClass="login-button"/>
+        <Button onAction="#handleClearFilter" text="Clear"/>
+        <HBox HBox.hgrow="ALWAYS"/>
+        <VBox alignment="CENTER_RIGHT" spacing="5">
+            <Label text="Total Revenue in Period"/>
+            <Label fx:id="totalRevenueLabel" text="0.00"><font><Font name="Arial Bold" size="24.0" /></font></Label>
+        </VBox>
+    </HBox>
+
+    <!-- Table Section -->
+    <VBox styleClass="card" VBox.vgrow="ALWAYS">
+        <padding><Insets top="20.0" right="20.0" bottom="20.0" left="20.0" /></padding>
+        <TableView fx:id="reservationsTable" VBox.vgrow="ALWAYS"/>
+    </VBox>
+</VBox>

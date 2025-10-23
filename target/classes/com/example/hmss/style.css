@@ -1,0 +1,279 @@
+/* === ENHANCED PREMIUM STYLESHEET === */
+
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "Roboto", "Arial", sans-serif;
+    -fx-background-color: #F8FAFC;
+    -fx-font-smoothing-type: lcd;
+
+    /* --- COLOR PALETTE --- */
+    -fx-primary-dark: #0F172A;
+    -fx-primary-accent: #3B82F6;
+    -fx-primary-accent-hover: #2563EB;
+    -fx-primary-highlight: #EFF6FF;
+    -fx-primary-text: #0F172A;
+    -fx-secondary-text: #64748B;
+    -fx-success: #10B981;
+    -fx-warning: #F59E0B;
+    -fx-danger: #EF4444;
+    -fx-border-light: #E2E8F0;
+    -fx-card-bg: #FFFFFF;
+}
+
+/* === LOGIN/REGISTER CONTAINER === */
+.login-container {
+    -fx-background-color: -fx-card-bg;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 40, 0, 0, 12);
+    -fx-padding: 48px 40px;
+}
+
+/* === TITLES === */
+.login-title {
+    -fx-font-size: 42px;
+    -fx-font-weight: 700;
+    -fx-fill: -fx-primary-text;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.05), 10, 0, 0, 2);
+}
+
+/* === FORM LABELS === */
+.form-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -fx-primary-text;
+    -fx-padding: 0 0 8px 4px;
+}
+
+/* === UNIFIED INPUT STYLING === */
+/* This will style BOTH login-textfield AND form-input the same way */
+.login-textfield,
+.form-input,
+.text-field,
+.password-field {
+    -fx-font-size: 15px;
+    -fx-background-color: -fx-card-bg;
+    -fx-border-color: -fx-border-light;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-prompt-text-fill: derive(-fx-secondary-text, 20%);
+    -fx-text-fill: -fx-primary-text;
+    -fx-padding: 14px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.03), 8, 0, 0, 2);
+    -fx-min-height: 45px;
+    -fx-pref-height: 45px;
+}
+
+.login-textfield:focused,
+.form-input:focused,
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: -fx-primary-accent;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.25), 12, 0, 0, 0);
+    -fx-background-color: -fx-card-bg;
+}
+
+.login-textfield:hover,
+.form-input:hover,
+.text-field:hover,
+.password-field:hover {
+    -fx-border-color: derive(-fx-border-light, -15%);
+}
+
+/* === BUTTONS === */
+.login-button,
+.primary-button {
+    -fx-background-color: linear-gradient(to bottom, -fx-primary-accent, derive(-fx-primary-accent, -8%));
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 10px;
+    -fx-padding: 16px 32px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.3), 20, 0, 0, 6);
+    -fx-cursor: hand;
+    -fx-min-height: 50px;
+}
+
+.login-button:hover,
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to bottom, -fx-primary-accent-hover, derive(-fx-primary-accent-hover, -8%));
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.45), 25, 0, 0, 10);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.login-button:pressed,
+.primary-button:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.2), 15, 0, 0, 3);
+}
+
+/* === HYPERLINKS === */
+.hyperlink {
+    -fx-text-fill: -fx-primary-accent;
+    -fx-font-size: 14px;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+    -fx-padding: 8px 0;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: -fx-primary-accent-hover;
+    -fx-underline: true;
+}
+
+.hyperlink:visited {
+    -fx-text-fill: -fx-primary-accent;
+}
+
+/* === ERROR LABELS === */
+.label[fx\:id="errorLabel"] {
+    -fx-text-fill: -fx-danger;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-padding: 5px 0;
+}
+
+/* === SIDEBAR (for dashboard) === */
+.sidebar {
+    -fx-background-color: -fx-primary-dark;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 30, 0, 5, 0);
+}
+
+.sidebar-header {
+    -fx-padding: 32px 24px 24px 24px;
+    -fx-background-color: rgba(255, 255, 255, 0.02);
+}
+
+.sidebar .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.5);
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-padding: 24px 24px 12px 24px;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12px;
+    -fx-text-fill: rgba(255, 255, 255, 0.7);
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14px 20px;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: #FFFFFF;
+    -fx-scale-x: 1.02;
+}
+
+.sidebar-button-selected {
+    -fx-background-color: linear-gradient(to right, rgba(59, 130, 246, 0.25), rgba(59, 130, 246, 0.05));
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.4), 15, 0, 0, 0);
+}
+
+/* === CARDS === */
+.card {
+    -fx-background-color: -fx-card-bg;
+    -fx-background-radius: 16px;
+    -fx-border-color: transparent;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.06), 30, 0, 0, 8);
+    -fx-padding: 24px;
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.12), 40, 0, 0, 12);
+    -fx-border-color: -fx-border-light;
+    -fx-translate-y: -4px;
+}
+
+/* === TABLE VIEW === */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-radius: 12px;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 12px 12px 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent -fx-border-light transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: -fx-primary-text;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-padding: 20px 16px;
+}
+
+.table-view .table-cell {
+    -fx-border-color: transparent;
+    -fx-padding: 20px 16px;
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-primary-text;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: -fx-card-bg;
+    -fx-border-color: transparent transparent -fx-border-light transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: -fx-primary-highlight;
+    -fx-cursor: hand;
+}
+
+.table-view:focused .table-row-cell:selected {
+    -fx-background-color: linear-gradient(to right, rgba(59, 130, 246, 0.15), rgba(59, 130, 246, 0.05));
+}
+
+/* === SCROLLBARS === */
+.scroll-bar:vertical {
+    -fx-pref-width: 10px;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: derive(-fx-border-light, -20%);
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: -fx-secondary-text;
+}
+
+/* === BADGES === */
+.badge-success {
+
+    -fx-background-color: rgba(16, 185, 129, 0.1);
+    -fx-text-fill: -fx-success;
+    -fx-background-radius: 6px;
+    -fx-padding: 4px 12px;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+}
+
+.badge-danger {
+    -fx-background-color: rgba(239, 68, 68, 0.1);
+    -fx-text-fill: -fx-danger;
+    -fx-background-radius: 6px;
+    -fx-padding: 4px 12px;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+}

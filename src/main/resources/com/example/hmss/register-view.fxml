@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import java.net.URL?>
+
+<StackPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hmss.Controller.RegisterController">
+    <stylesheets>
+        <URL value="@style.css" />
+    </stylesheets>
+
+    <VBox alignment="CENTER" styleClass="login-container" maxWidth="400.0" spacing="20.0">
+        <padding>
+            <Insets bottom="50.0" left="50.0" right="50.0" top="50.0" />
+        </padding>
+
+        <Text styleClass="login-title" text="Create Account" />
+
+        <VBox spacing="5.0">
+            <Label text="Full Name" styleClass="form-label"/>
+            <TextField fx:id="fullNameField" promptText="e.g., John Doe" styleClass="form-input"/>
+        </VBox>
+
+        <VBox spacing="5.0">
+            <Label text="Username" styleClass="form-label"/>
+            <TextField fx:id="usernameField" promptText="Choose a username" styleClass="form-input"/>
+        </VBox>
+
+        <VBox spacing="5.0">
+            <Label text="Email" styleClass="form-label"/>
+            <TextField fx:id="emailField" promptText="your.email@example.com" styleClass="form-input"/>
+        </VBox>
+
+        <VBox spacing="5.0">
+            <Label text="Password" styleClass="form-label"/>
+            <PasswordField fx:id="passwordField" promptText="Enter a password" styleClass="form-input"/>
+        </VBox>
+
+        <VBox spacing="5.0">
+            <Label text="Initial Balance (eg. 200.0)" styleClass="form-label"/>
+            <TextField fx:id="balanceField" promptText="Enter starting balance" styleClass="form-input"/>
+        </VBox>
+
+        <Label fx:id="errorLabel" textFill="#EF4444" managed="false" visible="false"/>
+
+        <Button onAction="#handleRegister" text="REGISTER" styleClass="login-button" prefWidth="300.0"/>
+
+        <Hyperlink onAction="#switchToLogin" text="Already have an account? Login" />
+    </VBox>
+</StackPane>

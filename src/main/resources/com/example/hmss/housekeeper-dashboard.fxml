@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import java.net.URL?>
+
+<BorderPane prefHeight="700.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hmss.Controller.HousekeeperDashboardController">
+    <stylesheets>
+        <URL value="@style.css" />
+    </stylesheets>
+    <left>
+        <VBox styleClass="sidebar" prefWidth="220.0" spacing="10.0">
+            <padding><Insets top="20.0" /></padding>
+            <Label text="HOUSEKEEPING"><font><Font name="Arial Bold" size="20.0" /></font><padding><Insets left="15.0" bottom="20.0" /></padding></Label>
+            <Button text="Cleaning Tasks" styleClass="sidebar-button-selected" prefWidth="220.0" />
+            <VBox VBox.vgrow="ALWAYS" />
+            <Button onAction="#handleLogout" text="Logout" styleClass="sidebar-button" prefWidth="220.0" />
+            <padding><Insets bottom="10.0" /></padding>
+        </VBox>
+    </left>
+    <center>
+        <VBox styleClass="main-view" spacing="20.0">
+            <padding><Insets bottom="30.0" left="30.0" right="30.0" top="30.0" /></padding>
+            <Label fx:id="welcomeLabel" text="Welcome, Housekeeper!"><font><Font name="Arial Bold" size="32.0" /></font></Label>
+            <VBox styleClass="card" VBox.vgrow="ALWAYS">
+                <padding><Insets top="20.0" right="20.0" bottom="20.0" left="20.0" /></padding>
+                <Label text="Rooms Requiring Service"><font><Font name="Arial Bold" size="18.0" /></font></Label>
+                <TableView fx:id="cleaningTasksTable" VBox.vgrow="ALWAYS"/>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

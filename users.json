@@ -1,0 +1,20 @@
+{
+  "rec": {
+    "username": "rec",
+    "password": "pass",
+    "fullName": "Jane Smith",
+    "email": "jane.smith@email.com"
+  },
+  "hk": {
+    "username": "hk",
+    "password": "pass",
+    "fullName": "Maria Garcia",
+    "email": "maria.g@hotel.com"
+  },
+  "admin": {
+    "username": "admin",
+    "password": "admin",
+    "fullName": "Admin Boss",
+    "email": "admin@hotel.com"
+  }
+}
